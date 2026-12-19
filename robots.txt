@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gabevoren-cmd.github.io/sipa-legal/sitemap.xml
